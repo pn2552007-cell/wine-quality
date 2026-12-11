@@ -14,7 +14,11 @@ st.set_page_config(
 def load_model():
     return joblib.load("wine_quality.pkl")
 
-model = load_model()
+try:
+    model = load_model()
+except Exception as e:
+    st.error(f"Model loading failed: {e}")
+    st.stop()
 
 st.title("🍷 Wine Quality Check")
 st.write("Enter the wine features to predict its quality.")
