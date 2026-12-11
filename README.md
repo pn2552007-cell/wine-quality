@@ -34,7 +34,7 @@ A Machine Learning web application that predicts wine quality based on its physi
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone [YOUR_REPOSITORY_URL](https://github.com/pn2552007-cell/wine-quality.git)
 cd wine-quality
 ```
 
