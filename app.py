@@ -1,7 +1,9 @@
 
-import joblib
 import streamlit as st
 import pandas as pd
+import numpy as np
+import joblib
+
 
 st.set_page_config(
     page_title="Wine Quality",
@@ -71,3 +73,4 @@ if submit:
         st.success("Good Quality Wine! 🍷")
     else:
         st.error("Bad Quality Wine")
+
